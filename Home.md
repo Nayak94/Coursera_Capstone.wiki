@@ -12,7 +12,3 @@ The Electric Circuit is Canada’s first public charging network for electric ve
 
 
 
-Recharge station name	Site name	Address	Street	Suite	City	State	Postal Code	Charging level	Latitude	Longitude	Price	Pricing	Location type
-0	CEA-12392	100 rue Saint-Angélique	100 rue Sainte-Angélique Saint-Basile QC G0A 3G0	100 rue Sainte-Angélique	NaN	Saint-Basile	QC	G0A 3G0	Niveau 2	46.757082	-71.825451	1.0	per hour	NaN
-1	CEA-11452	1001 | BSR | ANJ | 7070 Jean-Talon	7070 rue Jean-Talon Est Montréal QC H1M 3T4	7070 rue Jean-Talon Est	NaN	Montréal	QC	H1M 3T4	Niveau 2	45.597132	-73.569316	1.0	per hour	on street
-
