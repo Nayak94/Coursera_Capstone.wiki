@@ -10,5 +10,5 @@ It will be fair to make a statement saying that *at present, mostly all the gove
 
 The Electric Circuit is Canada’s first public charging network for electric vehicles (EVs). It offers both 240-volt and 400-volt charging stations. The stations are installed in the parking lots of the Circuit’s numerous partners across Québec and in Eastern Ontario. They provide a neatly structured csv and also an interactive map showing the locations of all public charging station across Québec. I'll be using the same data which can be found [here](https://lecircuitelectrique.com/en/find-a-station/).
 
-
+[[https://github.com/Nayak94/Coursera_Capstone/blob/1449ca684819f561ebaebd398ce5d9f4c6cf676a/EV.JPG]]
 
