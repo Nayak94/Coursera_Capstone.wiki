@@ -12,5 +12,5 @@ The Electric Circuit(lecircuitelectrique in french) is Canada’s first public c
 
 [[https://github.com/Nayak94/Coursera_Capstone/blob/1449ca684819f561ebaebd398ce5d9f4c6cf676a/EV.JPG]]
 
-Since the data size of charging stations across whole Québec is quite large and also considering the limit on API calls being made to foursquare, we'll be restricting our dataset to just Montréal. As you can see from the image that the dataset is neatly structured, facilitating us with the required location coordinates of the charging stations, address, site name, etc. It still needs some cleaning like removing unwanted columns, taking care of NaN values before applying the algorithm. 
+Since the data size of charging stations across whole Québec is quite large and also considering the limit on API calls being made to foursquare, we'll be restricting our dataset to just Montréal. As you can see from the image that the dataset is neatly structured, facilitating us with the required location coordinates of the charging stations, address, site name, etc. It still needs some cleaning like removing unwanted columns, taking care of NaN values before applying the algorithm. In order to explore the venues near a location using foursquare, you need the latitude and longitude which we have from our dataset and we'll be making the calls to the 'explore' URI of foursquare. 
 
